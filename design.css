@@ -1,0 +1,18 @@
+h1 {
+  text-align: center;
+  color: orangered;
+  font-weight: bold;
+  text-shadow: -2px -2px 0 black, -2 -2 0 black;
+}
+
+h2 {
+  text-align: center;
+  color: rgb(244, 66, 1);
+  font-weight: bold;
+  text-shadow: 2px 2px 0 black, 2px 2px 0 black;
+}
+
+body {
+  background-image: url("images/JosephinesBarbequeLogo.jpg");
+  background-size: cover;
+}

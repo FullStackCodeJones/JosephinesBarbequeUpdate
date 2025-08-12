@@ -2,28 +2,76 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Josephine's Barbeque</title>
-    <link rel="stylesheet" href="design.css"
+    <link rel="stylesheet" href="design.css" />
   </head>
   <body>
-    <h1>WE COOK WITH LOVE</h1>
-    <h2>REAL SMOKE. REAL SOUTH. REAL GOOD.</h2>
-    <br />
-    <h3>Customer Testimonial</h3>
-    <div class="testimonial-videos">
-      <iframe width="560" height="315" src="<iframe
-        width="560"
-        height="315"
-        src="https://www.youtube.com/embed/T3dQoOHDAJY?si=8bLnCatqWaVk3WK7&amp;start=80"
-        title="YouTube video player"
-        frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-      ></iframe>
-    </div>
+    <header class="hero">
+      <div class="container">
+        <h1>WE COOK WITH LOVE</h1>
+        <h2>REAL SMOKE. REAL SOUTH. REAL GOOD.</h2>
+      </div>
+    </header>
 
-    <br />
+    <main>
+      <section class="section about">
+        <div class="container narrow">
+          <h3>About Josephine’s</h3>
+          <p>
+            Slow-smoked, sauce-kissed, and served with love. This is the kind of
+            barbeque that brings family closer and makes you text your distant
+            cousin and say, “you need to try this.”
+          </p>
+        </div>
+      </section>
+
+      <section class="section testimonial">
+        <div class="container narrow">
+          <h3>Video Customer Testimonial</h3>
+          <div class="testimonial-video">
+            <iframe
+              src="https://www.youtube.com/embed/T3dQoOHDAJY?start=80&controls=1"
+              title="YouTube video player"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="section menu">
+        <div class="container narrow">
+          <h3>Menu Highlights</h3>
+          <ul class="menu-list">
+            <li>Brisket Plate</li>
+            <li>Ribs by the Rack</li>
+            <li>Pulled Pork Sandwich</li>
+            <li>Mac &amp; Cheese, Collards, Cornbread</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section visit">
+        <div class="container narrow">
+          <h3>Visit Us</h3>
+          <p>
+            Kingstree SC and Convinton GA • Open Wed–Sun • Call Ahead for Large
+            Orders.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container narrow">
+        <p>© <span id="year"></span> Josephine’s Barbeque</p>
+      </div>
+    </footer>
+
+    <script>
+      // tiny helper so the footer year is current
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
   </body>
 </html>
